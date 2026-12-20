@@ -14,3 +14,7 @@ Change the hourly demand for each direction and the random seed, select **Run co
 This simplified model omits turns, pedestrians, emergency vehicles, coordination and real sensor feeds. It is an educational comparison and cannot control physical traffic signals.
 
 Run `node --test` with Node.js 22+ for determinism, flow conservation, clearance timing, empty roads and the reference scenario. Core functions live in simulator.js. The UI uses plain SVG and JavaScript.
+
+## Community and license
+
+[How to contribute](CONTRIBUTING.md) · [Report a security concern](SECURITY.md) · [MIT license](LICENSE)
