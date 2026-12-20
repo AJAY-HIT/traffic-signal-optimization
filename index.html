@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Junction · Traffic signal optimization</title><link rel="stylesheet" href="style.css">
+<script defer src="simulator.js"></script><script defer src="app.js"></script></head>
+<body><header><nav><strong>Junction / 04</strong><span>Single intersection · 15 simulated minutes</span></nav></header>
+<main><small>Traffic signal optimization</small><h1>Which signal clears the queue?</h1>
+<p>Set arrivals per hour for each approach. Both controllers see the same traffic.</p>
+<section><form id="controls"></form></section>
+<div class="stats" id="stats"></div>
+<section><div class="row"><h2>Intersection replay</h2><button id="play">Play at 10×</button></div>
+<div class="roads"><div><small>Fixed cycle</small><svg viewBox="0 0 320 240" id="fixed" aria-label="Fixed signal queue"></svg></div>
+<div><small>Queue adaptive</small><svg viewBox="0 0 320 240" id="adaptive" aria-label="Adaptive signal queue"></svg></div></div>
+<div class="row"><label>Simulation time <output id="time"></output><input id="slider" type="range" min="0" max="899" value="119"></label></div>
+<p class="note">Each number is a waiting vehicle count. Green marks the active pair. Amber indicates a three-second clearance.</p></section>
+<section><h2>Total vehicles waiting over time</h2><svg id="chart" viewBox="0 0 860 200" aria-label="Queue comparison"></svg>
+<p><b style="color:#ab5321">━ Fixed</b> &nbsp; <b style="color:#205baa">━ Adaptive</b></p><div class="scroll"><table><thead><tr><th>Controller</th><th>Served</th><th>Waiting at end</th><th>Peak queue</th><th>Switches</th></tr></thead><tbody id="summary"></tbody></table></div></section>
+<footer>Delay includes time spent waiting by vehicles still queued at the end. Synthetic simulation for learning only.</footer></main></body></html>
